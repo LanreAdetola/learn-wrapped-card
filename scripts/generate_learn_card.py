@@ -73,7 +73,7 @@ def main(data_path, out_path):
             bw = int((pw - 48 - lw - 70) * v / mx) if v else 0
             d.rounded_rectangle((x + 24 + lw, yy, x + 24 + lw + max(bw, 4), yy + bh), 6, fill=c)
             d.text((x + 24 + lw + max(bw, 4) + 10, yy + (3 if wide else 0)), fmt(v), font=font("SemiBold", 17), fill=TEXT)
-    panel(60, 640, "Listed study hours by theme", [(n, col[n], m / 60) for n, m in themes], lambda v: f"{v:.1f} h", True)
+    panel(60, 640, "Listed study hours by category", [(n, col[n], m / 60) for n, m in themes], lambda v: f"{v:.1f} h", True)
     panel(720, 420, "Modules completed per month", [(MON[i], (0, 164, 239) if i != best else (255, 185, 0), mo[i]) for i in range(12)], str, False)
     y += ch + 24
 
