@@ -1,0 +1,146 @@
+{
+  "year": 2026,
+  "footer": "",
+  "categories": [
+    {
+      "name": "Developer",
+      "color": [
+        120,
+        200,
+        140
+      ],
+      "items": [
+        {
+          "title": "C# classes, properties, methods",
+          "type": "skill",
+          "minutes": 283
+        },
+        {
+          "title": "Resolve GitHub issues with Copilot",
+          "type": "skill",
+          "minutes": 92
+        },
+        {
+          "title": "Azure Load Testing with GitHub Actions",
+          "type": "skill",
+          "minutes": 198
+        },
+        {
+          "title": "AI-assisted development with Copilot",
+          "type": "skill",
+          "minutes": 479
+        },
+        {
+          "title": "ASP.NET Core web app consuming an API",
+          "type": "skill",
+          "minutes": 138
+        },
+        {
+          "title": "GitHub Copilot certification (GH-300)",
+          "type": "cert",
+          "minutes": 524
+        }
+      ]
+    },
+    {
+      "name": "AI",
+      "color": [
+        80,
+        190,
+        255
+      ],
+      "items": [
+        {
+          "title": "Gen AI chat app, Foundry SDK",
+          "type": "skill",
+          "minutes": 55
+        },
+        {
+          "title": "Get started developing agents, Foundry",
+          "type": "skill",
+          "minutes": 58
+        },
+        {
+          "title": "MCP tools with Foundry agents",
+          "type": "skill",
+          "minutes": 51
+        },
+        {
+          "title": "Create an AI agent",
+          "type": "skill",
+          "minutes": 58
+        }
+      ]
+    },
+    {
+      "name": "Business ops",
+      "color": [
+        255,
+        150,
+        120
+      ],
+      "items": [
+        {
+          "title": "Automate with Power Automate",
+          "type": "skill",
+          "minutes": 217
+        },
+        {
+          "title": "Generate reports with AI research agents",
+          "type": "skill",
+          "minutes": 57
+        },
+        {
+          "title": "Build an agent in Copilot Studio",
+          "type": "skill",
+          "minutes": 368
+        }
+      ]
+    },
+    {
+      "name": "Infra",
+      "color": [
+        190,
+        150,
+        255
+      ],
+      "items": [
+        {
+          "title": "Deploy apps on Azure Container Apps",
+          "type": "skill",
+          "minutes": 339
+        }
+      ]
+    },
+    {
+      "name": "Security",
+      "color": [
+        255,
+        110,
+        140
+      ],
+      "items": [
+        {
+          "title": "Secure AI solutions in the cloud",
+          "type": "skill",
+          "minutes": 162
+        }
+      ]
+    },
+    {
+      "name": "Data",
+      "color": [
+        255,
+        190,
+        70
+      ],
+      "items": [
+        {
+          "title": "Fabric Data Engineer Associate (DP-700)",
+          "type": "cert",
+          "minutes": 1597
+        }
+      ]
+    }
+  ]
+}
