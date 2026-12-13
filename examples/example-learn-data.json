@@ -44,7 +44,7 @@
   {
    "date": "2026-01-21",
    "minutes": 120,
-   "theme": "AI and agents",
+   "theme": "AI",
    "passed": true,
    "title": "Example module 6"
   },
@@ -72,7 +72,7 @@
   {
    "date": "2026-01-14",
    "minutes": 120,
-   "theme": "AI and agents",
+   "theme": "AI",
    "passed": false,
    "title": "Example module 10"
   },
@@ -93,7 +93,7 @@
   {
    "date": "2026-09-13",
    "minutes": 120,
-   "theme": "AI and agents",
+   "theme": "AI",
    "passed": true,
    "title": "Example module 13"
   },
@@ -107,7 +107,7 @@
   {
    "date": "2026-06-03",
    "minutes": 75,
-   "theme": "AI and agents",
+   "theme": "AI",
    "passed": true,
    "title": "Example module 15"
   },
@@ -205,14 +205,14 @@
   {
    "date": "2026-05-08",
    "minutes": 60,
-   "theme": "AI and agents",
+   "theme": "AI",
    "passed": true,
    "title": "Example module 29"
   },
   {
    "date": "2026-03-12",
    "minutes": 60,
-   "theme": "AI and agents",
+   "theme": "AI",
    "passed": false,
    "title": "Example module 30"
   },

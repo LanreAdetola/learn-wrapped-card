@@ -17,6 +17,9 @@ Your Microsoft Learn transcript as a PDF. Download it from the Learn portal: sig
 pip install -r requirements.txt
 python3 scripts/generate_card.py examples/example-data.json my-card.png
 python3 scripts/generate_learn_card.py examples/example-learn-data.json my-learn-card.png
+# LinkedIn-friendly 4:5 two-image versions with larger text:
+python3 scripts/generate_cert_slides.py examples/example-data.json cert1.png cert2.png
+python3 scripts/generate_learn_slides.py examples/example-learn-data.json learn1.png learn2.png
 ```
 
 Edit a copy of `examples/example-data.json` with your own credentials, then run the same command on it.
