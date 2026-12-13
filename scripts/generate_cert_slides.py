@@ -42,10 +42,10 @@ def main(src,out1,out2):
     # ---- slide 1
     im=Image.new("RGB",(W,H),BG); d=ImageDraw.Draw(im)
     banner(im,d,year,("Microsoft Learn","Certification Wrapped"),"")
-    y=320; tw=(W-80-2*20)//3
-    for i,(v,l) in enumerate([(str(n),"credentials"),(str(certs),"certifications"),(str(hrs),"study hours")]):
-        x=40+i*(tw+20); d.rounded_rectangle((x,y,x+tw,y+170),22,fill=PANEL)
-        d.text((x+28,y+14),v,font=font("ExtraBold",92),fill=TEXT); d.text((x+28,y+122),l,font=font("SemiBold",30),fill=MUTED)
+    y=320; tw=(W-80-3*16)//4
+    for i,(v,l) in enumerate([(str(n),"credentials"),(str(certs),"certs"),(str(skills),"Applied Skills"),(str(hrs),"study hours")]):
+        x=40+i*(tw+16); d.rounded_rectangle((x,y,x+tw,y+170),22,fill=PANEL)
+        d.text((x+22,y+14),v,font=font("ExtraBold",84),fill=TEXT); d.text((x+22,y+124),l,font=font("SemiBold",25),fill=MUTED)
     y=520; d.text((40,y),"Study hours by category",font=font("Bold",38),fill=TEXT); y+=64
     mx=max(c["min"] for c in cats); rh=88
     for c in cats:
