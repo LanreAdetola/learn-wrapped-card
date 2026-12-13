@@ -8,7 +8,7 @@ description: Build year-in-review images from a Microsoft Learn transcript, in t
 Turn a Microsoft Learn transcript into shareable images. There are two kinds, and they are different things, so name them differently:
 
 - **Microsoft Learn Certification Wrapped** (credentials only): a blue banner, a credentials-per-category chart, a study-hours-per-category chart, and a list of every Applied Skill and certification earned in the year. Built with `scripts/generate_card.py`.
-- **Microsoft Learn Wrapped** (all learning): modules and learning paths completed in the year, whether or not they led to a credential. Totals, study hours by theme, modules per month, longest modules. Built with `scripts/generate_learn_card.py`.
+- **Microsoft Learn Wrapped** (all learning): modules and learning paths completed in the year, whether or not they led to a credential. Totals, study hours by category, modules per month, longest modules. Built with `scripts/generate_learn_card.py`.
 
 Ask which the person wants, or offer both. Many people did a lot of learning that never produced a credential, so when they say "wrapped" with no qualifier, build both.
 
